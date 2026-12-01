@@ -1,0 +1,7 @@
+*.o
+*.out
+*.exe
+program
+students.csv
+server.log
+images.bin
